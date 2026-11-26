@@ -1,0 +1,6 @@
+{
+  "name": "Realme x Pixel Pro Cam",
+  "description": "Professional camera app featuring realme GT6 & GT Neo 5 exclusive modes, Camera2 API controls, Google Pixel AI algorithms, and instant LINE, Facebook, and Telegram sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
